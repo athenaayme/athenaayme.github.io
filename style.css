@@ -1,0 +1,14 @@
+body{
+background-color: pink;
+color: rgb(59, 2, 85);
+padding: 10px
+}
+#image {
+float: left;
+}
+#description {
+float:right;
+}
+#reviews {
+clear: both;
+}
